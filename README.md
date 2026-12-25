@@ -1,0 +1,24 @@
+# Tier 2：開放與開源改造技能庫 (`skills-open`)
+
+此資料夾為**獨立 Git 儲存庫**，對應 GitHub Organization 下的：
+- `GitHub: Boduhn-KC/skills-open`
+
+存放可公開、無隱私機密風險的通用技能，以及從 GitHub 挖寶改造成 `SKILL.md` 的開源工作流。可安全 `git clone` 到 Windows、Mac 與非獨佔 SSH 工作站。
+
+## GitHub 挖寶改造用法
+
+看到好用的開源專案時，直接把網址交給 `agy`：
+> 「幫我閱讀這個 GitHub Repo 的核心做法，將它轉化封裝成符合我格式的 Skill，放進 `~/Boduhn_KC/01_Skills/open/` 裡。」
+
+## Mac 與非獨佔 SSH 工作站一鍵部署
+
+本庫內附跨平台部署腳本 [scripts/setup-unix.sh](./scripts/setup-unix.sh)（隨開放庫同步至 GitHub 後可直接執行）：
+
+- **個人 Mac（完整雙技能庫＋三層骨架）**：
+  ```bash
+  bash ~/Boduhn_KC/01_Skills/open/scripts/setup-unix.sh --mode mac
+  ```
+- **非獨佔 SSH 工作站（僅開放技能＋`rclone.conf` 安全檢查）**：
+  ```bash
+  bash ~/Boduhn_KC/01_Skills/open/scripts/setup-unix.sh --mode ssh
+  ```
