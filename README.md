@@ -22,3 +22,7 @@
   ```bash
   bash ~/Boduhn_KC/01_Skills/open/scripts/setup-unix.sh --mode ssh
   ```
+
+## 目前收錄技能
+
+- [skill-security-mirror/SKILL.md](./skill-security-mirror/SKILL.md)：外部開源 AI Skill 與 MCP Server 的「照妖鏡」安全審查與無菌蒸餾通用基線（僅限公開／Open 單一路徑可選配雲端掃描，嚴禁全機自動探索）。
